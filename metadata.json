@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia",
+  "description": "Aurelia — Mentorship, Retreats & Private Community for Women Leaders",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
